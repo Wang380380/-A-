@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🧠 Token中转项目 | 新手必读完整流程</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- 添加图标库 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 浮动目录 -->
+    <div class="floating-toc" id="floatingToc">
+        <div class="toc-header">
+            <i class="fas fa-bars"></i>
+            <span>目录</span>
+        </div>
+        <button class="toc-toggle" id="tocToggle">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <nav class="toc-content">
+            <a href="#hero" class="toc-item active">
+                <i class="fas fa-home"></i>
+                <span>首页</span>
+            </a>
+            <a href="#start" class="toc-item">
+                <i class="fas fa-rocket"></i>
+                <span>快速开始</span>
+            </a>
+            <a href="#guide" class="toc-item">
+                <i class="fas fa-bullhorn"></i>
+                <span>获客指南</span>
+            </a>
+            <a href="#features" class="toc-item">
+                <i class="fas fa-star"></i>
+                <span>产品优势</span>
+            </a>
+            <a href="#process" class="toc-item">
+                <i class="fas fa-lightbulb"></i>
+                <span>获客观点</span>
+            </a>
+            <a href="#sales" class="toc-item">
+                <i class="fas fa-comments"></i>
+                <span>成交话术</span>
+            </a>
+            <a href="#customer" class="toc-item">
+                <i class="fas fa-users"></i>
+                <span>客户流程</span>
+            </a>
+            <a href="#commission" class="toc-item">
+                <i class="fas fa-dollar-sign"></i>
+                <span>佣金结算</span>
+            </a>
+            <a href="#faq" class="toc-item">
+                <i class="fas fa-question-circle"></i>
+                <span>常见问题</span>
+            </a>
+            <a href="#customer-guide" class="toc-item">
+                <i class="fas fa-book"></i>
+                <span>上手指南</span>
+            </a>
+            <a href="#daily" class="toc-item">
+                <i class="fas fa-calendar-check"></i>
+                <span>每日动作</span>
+            </a>
+            <a href="#contact" class="toc-item">
+                <i class="fas fa-phone"></i>
+                <span>联系我们</span>
+            </a>
+        </nav>
+    </div>
+
+    <!-- 返回顶部按钮 -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- 图片灯箱 -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <button class="lightbox-close" id="lightboxClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <img src="" alt="放大查看" class="lightbox-image" id="lightboxImage">
+        </div>
+    </div>
+
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">🧠 Token中转项目</div>
+            <ul class="nav-menu">
+                <li><a href="#start">快速开始</a></li>
+                <li><a href="#process">操作流程</a></li>
+                <li><a href="#customer">客户指南</a></li>
+                <li><a href="#faq">常见问题</a></li>
+                <li><a href="#contact">联系我们</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 头部横幅 -->
+    <header class="hero" id="hero">
+        <div class="container">
+            <h1>🧠 Token中转项目</h1>
+            <p class="subtitle">新手必读 | 完整流程指南</p>
+            <div class="hero-buttons">
+                <a href="https://shop.xuedingtoken.com/?invite=6V3M54BG" class="btn btn-primary" target="_blank">立即注册</a>
+                <a href="#start" class="btn btn-secondary">了解更多</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 快速开始 -->
+    <section id="start" class="section">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-rocket section-icon"></i>
+                🚀 快速开始
+            </h2>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h3>注册账号</h3>
+                    <p>访问注册地址</p>
+                    <a href="https://shop.xuedingtoken.com/?invite=6V3M54BG" target="_blank" class="step-link">前往注册 →</a>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h3>获取推广链接</h3>
+                    <p>成为合伙人后，获得专属推广链接</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h3>开始获客</h3>
+                    <p>在小红书、咸鱼、推特、抖音等平台推广</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <h3>客户购买</h3>
+                    <p>客户通过你的链接下单</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">5</div>
+                    <h3>获得佣金</h3>
+                    <p>默认绑定推广关系，获得25%佣金</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 获客详细指南 -->
+    <section class="section bg-light" id="guide">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-bullhorn section-icon"></i>
+                📢 获客详细指南
+            </h2>
+            <div class="content-box">
+                <h3>③ 获客</h3>
+                <h4>去这些地方发：</h4>
+                <ul class="platform-list">
+                    <li>小红书</li>
+                    <li>咸鱼</li>
+                    <li>推特</li>
+                    <li>抖音评论区截流</li>
+                </ul>
+
+                <h4>宣传文案参考：</h4>
+                <div class="promo-text">
+                    <h5>Claude Code满血版支持Sonnet/Opus 4.7</h5>
+                    <p>1块钱，1刀，支持最新 Claude Sonnet/Opus 4.7 完整满血版本</p>
+                    <p>24小时在线发货，需要的可直接购买！</p>
+                    <p>含缓存消耗只会更低！耐用版额度</p>
+                    <p>缓存命中率100%</p>
+
+                    <h5>为什么选我们：</h5>
+                    <ul class="promo-features">
+                        <li><strong>满血工具调用能力：</strong>模型可以联网搜索，可以查看链接内容，使用满血能力模型无阉割，其他家的全都无法正常使用！</li>
+                        <li><strong>无额度期限：</strong>额度永不过期，想用可以随时使用</li>
+                        <li><strong>超高性价比：</strong>1块钱足够跑完一个中型项目，开发者友好</li>
+                        <li><strong>满血版模型：</strong>Sonnet/Opus 4.7原版能力，代码生成、逻辑推理拉满</li>
+                        <li><strong>开箱即用：</strong>下单极速发送兑换码+接入地址，生成 API Key 即可调用</li>
+                    </ul>
+
+                    <p class="highlight-text">月卡无其他限制，无周限额，可用满 30 天，支持企业长期合作、支持企业开票，有需要可以私信</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 产品优势 -->
+    <section class="section" id="features">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-star section-icon"></i>
+                ✨ 为什么选择我们
+            </h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🔧</div>
+                    <h3>满血工具调用</h3>
+                    <p>模型可以联网搜索，查看链接内容，使用满血能力，模型无阉割</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⏰</div>
+                    <h3>无额度期限</h3>
+                    <p>额度永不过期，想用可以随时使用</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3>超高性价比</h3>
+                    <p>1块钱足够跑完一个中型项目，开发者友好</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🚀</div>
+                    <h3>满血版模型</h3>
+                    <p>Sonnet/Opus 4.7原版能力，代码生成、逻辑推理拉满</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>开箱即用</h3>
+                    <p>下单极速发送兑换码+接入地址，生成API Key即可调用</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>企业支持</h3>
+                    <p>支持企业长期合作、支持企业开票</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 获客核心观点 -->
+    <section id="process" class="section">
+        <div class="container">
+            <h2 class="section-title">🎯 获客核心观点</h2>
+            <div class="content-box">
+                <h3>如何辨别优质客户</h3>
+                <p class="highlight">核心观点：代理不是见人就聊，先分辨客户值不值得聊。垃圾客户消耗时间，优质客户才带来佣金。</p>
+
+                <h4>✅ 优质客户的5个特征：</h4>
+                <ul class="check-list">
+                    <li>已经有明确需求（问AI、Claude、API、中转站、账号、充值等关键词）</li>
+                    <li>愿意为效率付钱（不是一直问"有没有免费的"）</li>
+                    <li>能说清楚自己要干嘛（写代码、写论文、做内容、跑工作流等）</li>
+                    <li>关注稳定和交付，而不是只关注便宜</li>
+                    <li>回复效率高，能马上回答问题</li>
+                </ul>
+
+                <h4>✅ 优质客户案例：</h4>
+                <div class="customer-cases">
+                    <div class="case-item">
+                        <img src="images/case1.png" alt="客户案例1" class="case-image">
+                        <div class="case-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="case-item">
+                        <img src="images/case2.png" alt="客户案例2" class="case-image">
+                        <div class="case-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="case-item">
+                        <img src="images/case3.png" alt="客户案例3" class="case-image">
+                        <div class="case-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="case-item">
+                        <img src="images/case4.png" alt="客户案例4" class="case-image">
+                        <div class="case-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <h4>❌ 低质客户直接过滤：</h4>
+                <ul class="cross-list">
+                    <li>一上来就问"最低多少钱"</li>
+                    <li>一直问能不能免费试用</li>
+                    <li>不说需求，只让你解释半天</li>
+                    <li>明显不懂但又特别挑刺</li>
+                    <li>只比较价格，不关心稳定性</li>
+                    <li>讲话很冲、不尊重人</li>
+                    <li>问了半小时，最后说"我再看看"</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 成交话术 -->
+    <section class="section bg-light" id="sales">
+        <div class="container">
+            <h2 class="section-title">💬 成交话术结构</h2>
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="process-icon">1</div>
+                    <h3>确认需求</h3>
+                    <p>你这个需求主要是稳定使用AI，对吧？如果是长期用，中转会比自己折腾方便很多。</p>
+                </div>
+                <div class="process-step">
+                    <div class="process-icon">2</div>
+                    <h3>给解决方案</h3>
+                    <p>我们这边主要解决的是稳定入口、使用教程和后续问题处理。你不用自己研究太多，按教程走就能用。</p>
+                </div>
+                <div class="process-step">
+                    <div class="process-icon">3</div>
+                    <h3>给选择</h3>
+                    <p>如果你只是自己用，可以先走基础方案；如果你是项目/团队用，我建议直接选更稳定的方案。</p>
+                </div>
+                <div class="process-step">
+                    <div class="process-icon">4</div>
+                    <h3>推进付款</h3>
+                    <p>你要是确定用，我现在可以给你开通流程。付款后我发你教程和入口，有问题直接找我。</p>
+                </div>
+                <div class="process-step">
+                    <div class="process-icon">5</div>
+                    <h3>成交后交付</h3>
+                    <p>收到，我现在给你发入口和教程。你先按这个步骤操作，卡在哪一步截图发我。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 客户使用流程 -->
+    <section id="customer" class="section">
+        <div class="container">
+            <h2 class="section-title">👥 客户使用流程</h2>
+            <div class="customer-flow">
+                <div class="flow-item">
+                    <div class="flow-number">①</div>
+                    <h3>客户下单</h3>
+                    <p>在商店站购买</p>
+                </div>
+                <div class="flow-arrow">→</div>
+                <div class="flow-item">
+                    <div class="flow-number">②</div>
+                    <h3>获得兑换码</h3>
+                    <p>下单完成获得兑换码</p>
+                </div>
+                <div class="flow-arrow">→</div>
+                <div class="flow-item">
+                    <div class="flow-number">③</div>
+                    <h3>去主站兑换</h3>
+                    <p>输入兑换码获得余额</p>
+                </div>
+                <div class="flow-arrow">→</div>
+                <div class="flow-item">
+                    <div class="flow-number">④</div>
+                    <h3>创建API Key</h3>
+                    <p>客户自己生成密钥</p>
+                </div>
+                <div class="flow-arrow">→</div>
+                <div class="flow-item">
+                    <div class="flow-number">⑤</div>
+                    <h3>开始使用</h3>
+                    <p>配置完成即可使用</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 佣金结算 -->
+    <section class="section bg-light" id="commission">
+        <div class="container">
+            <h2 class="section-title">💵 佣金结算</h2>
+            <div class="commission-box">
+                <div class="commission-item">
+                    <h3>结算周期</h3>
+                    <p>每天结账</p>
+                </div>
+                <div class="commission-item">
+                    <h3>佣金比例</h3>
+                    <p>按订单金额抽成 25%</p>
+                </div>
+                <div class="commission-item">
+                    <h3>提供资料</h3>
+                    <p>邮箱、销售截图、支付宝收款码</p>
+                </div>
+                <div class="commission-item">
+                    <h3>联系方式</h3>
+                    <p>QQ: 1215437009</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 常见问题 -->
+    <section id="faq" class="section">
+        <div class="container">
+            <h2 class="section-title">❓ 常见问题（完整版 - 47个问答）</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">1. 充值的是RMB但显示的是美元符号，所以实际计费时还是按照RMB吗？</div>
+                    <div class="faq-answer">按照美元来计价</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">2. 有2个链接网址，我自己下单测试，也没看到佣金点，应该是没在你发的链接下下单</div>
+                    <div class="faq-answer">有两个网站，主站用来看消耗和创建api，商店站点是下单用的，可以看到佣金</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">3. 佣金如何结算？</div>
+                    <div class="faq-answer">目前每天晚上结算，后续改成三天一结算，直接转支付宝，流程是提供你的邮箱和销售截图和支付宝收款码，我一个个转</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">4. api密钥也是我们生成给他们的吗？</div>
+                    <div class="faq-answer">客户自己去主站上面生成</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">5. 是不是就是去闲鱼或者小红书吸引客流把推广链接发给他就可以了？</div>
+                    <div class="faq-answer">是的，选择成为合伙人之后发自己的推广链接给客户</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">6. 带有推广码的链接跳转去主站注册后用户会绑定到我的推荐里面吗？</div>
+                    <div class="faq-answer">会的，绑定的就是带有推广码的连接，这个要是你自己的</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">7. 那他后面在主站自己购买了商品后续不就没有返佣了？</div>
+                    <div class="faq-answer">不会，他们默认就是进入你自己的推广链接</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">8. 我现在的想法就是先获客能让客户通过我的链接去购买就可以了吧？</div>
+                    <div class="faq-answer">对，没错，想办法获客就好</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">9. 这个充值链接充值后是可以直接使用吗？还需要去cc注册账户吗？</div>
+                    <div class="faq-answer">充值后有兑换码，可以直接在主站使用，自己创建api</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">10. 主站注册和商店注册的邮箱不一样没事吧？</div>
+                    <div class="faq-answer">没事，这是两套系统</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">11. 按照分销模式，会不会无限分下去，怎么确定下级不会分销？</div>
+                    <div class="faq-answer">你只要把那个成为token商人，成为合伙人那个功能关闭，他就没有办法向下发展了</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">12. 咸鱼上面claude token的价格吗，我看咸鱼上的token好像更便宜</div>
+                    <div class="faq-answer">都是垃圾货，不用管，卖我们自己的就好</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">13. 是不是两个网站都需要注册？</div>
+                    <div class="faq-answer">对没错，是分开的系统，互不影响</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">14. 现在有哪些模型啊？</div>
+                    <div class="faq-answer">主站可以看到，opus4.6|sonnet4.6|haiku4.5，只支持 Claude 系列模型，模型名：claude-sonnet-4-6，claude-opus-4-6，claude-haiku-4-5</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">15. 企业用户可以开票吗？</div>
+                    <div class="faq-answer">可以的支持开票，我们收百分之七的成本，开税点为1的普通发票技术服务费</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">16. 这些多少美金一天对应是多少token一天？</div>
+                    <div class="faq-answer">只按照美元计价，模型不同消耗不同</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">17. 简单来说就是天策找供应商拿token，我们作为分销商推广，拿抽成。我说的对吗？</div>
+                    <div class="faq-answer">没错，我们合伙做的中转，大家作为分销商推广就好</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">18. 模型价格是多少？</div>
+                    <div class="faq-answer">这种比如opus是输入：$5.00 / 百万 tokens，输出：$25.00 / 百万 tokens。对没错，模型价格是官方价格</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">19. 这个是啥渠道？逆向的还是max号池？</div>
+                    <div class="faq-answer">四条线，智能调度，aws企业+bedrock+kiro+max</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">20. 客户问有缓存吗？缓存多少？</div>
+                    <div class="faq-answer">有缓存，100% 缓存，按照官方价格同步计算</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">21. 客户问不会科学上网怎么办？</div>
+                    <div class="faq-answer">换一个客户</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">22. 客户问开的发票是什么内容？</div>
+                    <div class="faq-answer">技术服务费，发票税率 1%，普通发票</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">23. 有缓存吗？缓存多少？</div>
+                    <div class="faq-answer">有缓存，按照官方价格计价</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">24. 大家设置给客户折扣的话一般会设置多少的优惠比例？</div>
+                    <div class="faq-answer">百分之五就够多了，然后告诉用户走你这个会优惠，他就会走了</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">25. 客户直接去掉邀请码直接主站买怎么办？</div>
+                    <div class="faq-answer">你给自己的链接带上优惠，他自然会从你这里下单</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">26. 注册地址要不要换成我自己的连接？</div>
+                    <div class="faq-answer">肯定的，要不没办法返佣的</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">27. 每秒的并发限制是多少？</div>
+                    <div class="faq-answer">默认10，最大1000，需要大功率额外说</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">28. 怎么避免别人直接跳过自己去注册购买呢？</div>
+                    <div class="faq-answer">设置优惠比率，一般百分之五就够多了</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">29. 问题是现在没有1.5以上倍率的组，都没法用</div>
+                    <div class="faq-answer">我们有满血2.3倍率的max</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">30. 这个跟claude里面充值对比，优惠幅度有多少？</div>
+                    <div class="faq-answer">不同套餐价格不同，没有具体优惠幅度，自己看商品去</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">31. 1美金是多少token？</div>
+                    <div class="faq-answer">外行问题，没办法回答，不同模型不同计价</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">32. B端问的问题，你是个人开发者吗？还是公司呢？有用户反馈记录嘛？</div>
+                    <div class="faq-answer">公司，没有反馈记录，自己可以花一块钱测试，测试都不想测试就别买了，不要跟这种蠢客户浪费时间</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">33. 如果客户要买的话，具体的是啥流程？需要同时注册两个网站吗？</div>
+                    <div class="faq-answer">客户只需要注册主站，商品购买的网站可以不注册，他能直接下单，只要是你的专属链接就行，记得给客户百分之一到百分之五的优惠就行</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">34. 商店购买的所有商品有时间限制吗？</div>
+                    <div class="faq-answer">没有</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">35. 一键部署在哪个包里面？</div>
+                    <div class="faq-answer">在主站里面有一个一键部署页面</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">36. 我有一部分直接通过我邀请注册的用户，和我的分销伙伴怎么分开呢？</div>
+                    <div class="faq-answer">你开两个帐号，一个开通下级，一个不开下级</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">37. 我啥也能打开，为啥网站打不开呢？</div>
+                    <div class="faq-answer">把梯子下了，不要开梯子</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">38. 商品里面的15美金/天是指的什么？</div>
+                    <div class="faq-answer">是每天给15美金的额度用量，给三十天，一天给15，每天清零</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">39. 这个群来这里进货，然后自己分销出去是不？</div>
+                    <div class="faq-answer">不是的，不需要你垫资，用户自己买就好</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">40. 支持接入第三方软件吗？怎么接入？</div>
+                    <div class="faq-answer">支持，OpenAI 协议请求地址用 https://xuedingtoken.com/v1，Anthropic 协议请求地址用 https://xuedingtoken.com。支持 CherryStudio，VSCode，Cline，Kiro 等第三方软件</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">41. 倍率是什么意思？不同的倍率有什么区别？</div>
+                    <div class="faq-answer">简单理解就是指你的扣费倍数，你的扣费成本=API 请求成本 x 倍率，假设你的一次请求成本是一美元，不同的分组倍率扣费是：0.3 分组倍率=1美元 x 0.3倍率=0.3美元（你的实际请求成本）</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">42. 为什么我一次对话消耗了很多额度？</div>
+                    <div class="faq-answer">和你的上下文内容还有倍率有关，一次输入携带大量的上下文会消耗更多的 token</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">43. 闲鱼上架商品后怎么交付？</div>
+                    <div class="faq-answer">用户下单后发送你的推广链接给他，让用户下单一块钱体验卡，或者你自己买个兑换码给他去测试</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">44. 用户用我的链接下单和他自己下单有什么区别，删掉推广码不是也能下单吗？</div>
+                    <div class="faq-answer">给你的推广链接设置1%-10%的客户折扣，客户在你这里下单有优惠，自己下单是原价</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">45. 配置好了但是发消息用不了？</div>
+                    <div class="faq-answer">检查你的配置，密钥，模型，分组，请求地址等等</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">46. Claude 配置后为什么提示Not logged in，Please run login？</div>
+                    <div class="faq-answer">Windows 用户在 C 盘找到User/你的用户名/.claude.json，在文件中添加"hasCompletedOnboarding"=true。Mac 用户打开用户目录，显示隐藏文件，找到.claude.json文件添加"hasCompletedOnboarding"=true。或者下载安装 CC Switch</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">47. OpenClaw 怎么配置？</div>
+                    <div class="faq-answer">直接抄作业，自己修改配置文件（详见文档）</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 客户上手指南 -->
+    <section class="section bg-light" id="customer-guide">
+        <div class="container">
+            <h2 class="section-title">📖 客户上手指南（4步开启满血AI）</h2>
+            <div class="guide-steps">
+                <div class="guide-step">
+                    <h3>第一步：商店下单（获取兑换码）</h3>
+                    <p>支付成功后，系统会自动发送一个兑换码给你，复制兑换码</p>
+                </div>
+                <div class="guide-step">
+                    <h3>第二步：主站兑换（充值余额）</h3>
+                    <p>打开 <a href="https://xuedingtoken.com/dashboard" target="_blank">https://xuedingtoken.com/dashboard</a>，页面导航栏找到 "兑换中心"，在输入框中粘贴你的兑换码，点击确定。✅ 余额立即可见，额度永不过期，想用随时用。</p>
+                </div>
+                <div class="guide-step">
+                    <h3>第三步：创建 API Key（获得通行证）</h3>
+                    <p>在第二步访问的网站点击 "API Keys" 选项，设置你的Key，点击保存，你会得到一段以 sk- 开头的字符串。⚠️ 重要：请立即复制并保存这段字符串，这就是你的 API Key，它是唯一的，请勿泄露。</p>
+                </div>
+                <div class="guide-step">
+                    <h3>第四步：配置与开始使用</h3>
+                    <p>将你生成的 API Key 和我们的接口转发地址填入你常用的工具中</p>
+                    <ul>
+                        <li>OpenAI 协议：https://xuedingtoken.com/v1</li>
+                        <li>Anthropic 协议：https://xuedingtoken.com</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 代理每日动作 -->
+    <section class="section" id="daily">
+        <div class="container">
+            <h2 class="section-title">📅 代理每日动作</h2>
+            <div class="content-box">
+                <p class="intro-text">代理每天只做 4 件事：</p>
+                <div class="daily-actions-list">
+                    <div class="action-item">
+                        <div class="action-number">1</div>
+                        <div class="action-content">
+                            <h3>发内容获客</h3>
+                            <p>发中转使用场景、AI 工具教程、客户案例、避坑提醒。</p>
+                        </div>
+                    </div>
+                    <div class="action-item">
+                        <div class="action-number">2</div>
+                        <div class="action-content">
+                            <h3>筛选客户</h3>
+                            <p><strong>以一块钱成交为目的</strong></p>
+                            <p>不要见人就聊，先问用途、要求。</p>
+                        </div>
+                    </div>
+                    <div class="action-item">
+                        <div class="action-number">3</div>
+                        <div class="action-content">
+                            <h3>推进成交</h3>
+                            <p>有需求就报价、发链接</p>
+                        </div>
+                    </div>
+                    <div class="action-item">
+                        <div class="action-number">4</div>
+                        <div class="action-content">
+                            <h3>记录反馈</h3>
+                            <p>谁成交了、从哪里来的、问了什么、卡在哪里，下次发内容继续用</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 核心提醒 -->
+    <section class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">⚠️ 给代理的核心提醒</h2>
+            <div class="content-box">
+                <ul class="reminder-list">
+                    <li>代理赚钱不是靠嘴皮子硬聊。是靠三件事：找到有需求的人，快速筛掉低质量客户，用标准话术把优质客户推到付款。</li>
+                    <li>不要和垃圾客户纠缠。不要免费当客服。不要无限解释。</li>
+                    <li>不要害怕报价。客户如果真有需求，价格不是最大问题。客户如果没有需求，你解释一万句也没用。</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我们 -->
+    <section id="contact" class="section bg-dark">
+        <div class="container">
+            <h2 class="section-title">📞 联系我们</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <h3>QQ</h3>
+                    <p>1215437009</p>
+                </div>
+                <div class="contact-item">
+                    <h3>主站</h3>
+                    <p><a href="https://xuedingtoken.com" target="_blank">xuedingtoken.com</a></p>
+                </div>
+                <div class="contact-item">
+                    <h3>商店站</h3>
+                    <p><a href="https://shop.xuedingtoken.com/?invite=6V3M54BG" target="_blank">shop.xuedingtoken.com</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Token中转项目. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
